@@ -1,10 +1,8 @@
-# Webpage Design — HTML & CSS> A collection of foundational web-development exercises built with HTML and CSS.
+# Webpage Design — HTML & CSS
 
 <div align="center">
-  <img src="assets/repository-banner.svg" alt="WEBPAGE DESIGN — repository banner" width="100%"/>
+  <img src="assets/repository-banner.svg" alt="WEBPAGE DESIGN — HTML and CSS" width="100%"/>
 </div>
-
-> A collection of foundational web-development exercises built with HTML and CSS.
 
 [![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
